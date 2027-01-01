@@ -62,7 +62,7 @@ Data structures written from scratch, without the Java collections library. I bu
 
 | Program | What it covers | Main class |
 |---|---|---|
-| [book-shop-with-stack-and-queue](projects/book-shop-with-stack-and-queue) | Semester project: the book shop app rebuilt on my own stack and queue classes | `book.shop.management.system.BookShopManagementSystemMain` |
+| [book-shop-with-stack-and-queue](projects/book-shop-with-stack-and-queue) | Semester project: the book shop app rebuilt on my own stack and queue classes. The redesigned version is in [book-shop-java](https://github.com/sayyam1864/book-shop-java) | `book.shop.management.system.BookShopManagementSystemMain` |
 
 ## How to run
 
