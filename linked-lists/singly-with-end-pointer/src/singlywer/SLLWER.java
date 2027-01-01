@@ -1,0 +1,103 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package singlywer;
+
+/**
+ *
+ * @author sayyam
+ */
+public class SLLWER<T> {
+    
+    class Node{
+    T data;
+    Node next;
+    }
+    Node start, end;
+    
+    public void insertAtStart(T value){
+        Node n = new Node();
+        n.data = value;
+        if(start == null){
+            start = end = n;
+        }else{
+            n.next = start;
+            start = n;
+        }
+    }
+    public void insertAtEnd(T value){
+        Node n = new Node();
+        n.data = value;
+        n.next = null;
+        if(start == null){
+            start = end = n;
+        }else{
+            end.next = n;
+            end = n;
+        }
+    }
+    
+    public T deleteAtStart(){
+        if(start == null){
+            System.out.println("List is empty");
+            return null;
+        }else{
+            T value = start.data;
+            start = start.next;
+            return value;
+        }
+    }
+    
+    public T deleteAtEnd(){
+        if(start == null){
+            System.out.println("List is already empty");
+            return null;
+        }else if(start == end){
+            T value = end.data;
+            start = end = null;
+            return value;
+        }else{
+            T value = end.data;
+            Node t = start;
+            while(t.next != end){
+                t = t.next;
+            }
+            t.next = null;
+            end = t;
+            return value;
+        }
+    }
+    
+    public void traverse(){
+        if(start == null){
+            System.out.println("List is empty");
+        }
+        else{
+            Node t = start;
+            while(t != null){
+                System.out.print(t.data + "-->");
+                t = t.next;
+            }System.out.println("null");
+        }
+    }
+    
+    public T search(T key){
+        if(start == null){
+            System.out.println("List is empty");
+            return null;
+        }
+        else{
+            Node t = start;
+            while(t != null){
+                if(t.data == key){
+                    System.out.println("Found");
+                    return t.data;
+                }
+                t = t.next;
+            }           
+        }
+        System.out.println("Not Found");
+        return null;
+    }
+}

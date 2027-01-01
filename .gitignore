@@ -1,0 +1,11 @@
+out/
+build/
+bin/
+target/
+*.class
+.idea/
+.vscode/
+nbproject/private/
+.DS_Store
+Thumbs.db
+.env
